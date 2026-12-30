@@ -1,0 +1,15 @@
+step_file,qty,flat_blank_in,material
+bottom_gusset.step,4,7.963 x  8.900,0.125 5052-H32
+bottom_gusset_mirrored.step,4,7.963 x  8.900,0.125 5052-H32
+bottom_tray.step,1,36.550 x 30.550,0.125 5052-H32
+caster_plate.step,4,7.000 x  5.500,0.125 5052-H32
+corner_gusset.step,4,7.963 x  8.900,0.125 5052-H32
+corner_gusset_mirrored.step,4,7.963 x  8.900,0.125 5052-H32
+corner_leg.step,4,4.775 x 29.250,0.125 5052-H32
+deck_stiffener.step,2,3.550 x 30.550,0.125 5052-H32
+front_plate.step,1,28.250 x 20.875,0.125 5052-H32
+handle_plate.step,4,3.000 x  3.000,0.125 5052-H32
+panel_spacer.step,4,2.000 x  1.000,0.125 5052-H32
+side_plate_left.step,1,17.000 x 20.875,0.125 5052-H32
+side_plate_right.step,1,17.000 x 20.875,0.125 5052-H32
+top_tray.step,1,37.550 x 31.550,0.125 5052-H32

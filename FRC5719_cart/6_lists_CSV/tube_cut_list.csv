@@ -1,0 +1,6 @@
+step_file,qty,tube_size,length_in,material
+side_brace_2x1.step,2,2x1 x 0.125 wall,33.0,6061-T6
+end_brace_2x1.step,2,2x1 x 0.125 wall,25.375,6061-T6
+deck_rail_2x1.step,2,2x1 x 0.125 wall,28.0,6061-T6
+handle_crossbar_2x1.step,1,2x1 x 0.125 wall,30.0,6061-T6
+handle_arm_2x1.step,2,2x1 x 0.125 wall,7.625,6061-T6
